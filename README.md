@@ -1,16 +1,27 @@
-# square_animation_task
+# Square Animation: Flutter Animation Task
 
-A new Flutter project.
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Live demo](https://img.shields.io/badge/demo-live-brightgreen)
 
-## Getting Started
+A focused Flutter exercise in animation and state handling. A square moves to the left or right edge of the screen with a smooth animation, and the controls respond to its current position and animation state.
 
-This project is a starting point for a Flutter application.
+**▶ Live demo:** https://engr-furqan-dev.github.io/square_animation_task/
 
-A few resources to get you started if this is your first Flutter project:
+## Behaviour
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **To Left / To Right** buttons animate the square to the matching edge
+- Buttons are **disabled while the square is animating**, so taps can't overlap
+- Each button is also **disabled when the square is already at that edge**
+- The layout adapts to the available screen width
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run locally
+
+```bash
+git clone https://github.com/engr-furqan-dev/square_animation_assignment.git
+cd square_animation_assignment
+flutter pub get
+flutter run -d chrome
+```
+
+The deployed web build is in [square_animation_task](https://github.com/engr-furqan-dev/square_animation_task).
